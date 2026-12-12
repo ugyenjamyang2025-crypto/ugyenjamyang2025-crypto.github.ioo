@@ -1,0 +1,25 @@
+
+<div class="tile-grid">
+
+    <a href="Project01.html" class="tile tile-one">
+        <div class="tile-content">
+            <h3>Living and Talking Soil</h3>
+            <p>Project01</p>
+        </div>
+    </a>
+
+    <a href="Project02.html" class="tile tile-two">
+        <div class="tile-content">
+            <h3>COMPUTER-AIDED DESIGN</h3>
+            <p>Project02</p>
+        </div>
+    </a>
+
+    <a href="Project03.html" class="tile tile-three">
+        <div class="tile-content">
+            <h3>COMPUTER-CONTROLLED CUTTING</h3>
+            <p>Project03</p>
+        </div>
+    </a>
+
+</div>
